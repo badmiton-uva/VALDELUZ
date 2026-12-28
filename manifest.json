@@ -1,0 +1,16 @@
+{
+ "name": "Valdeluz: el magnate",
+ "short_name": "Valdeluz",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#9db8c9",
+ "theme_color": "#9db8c9",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "icono.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
